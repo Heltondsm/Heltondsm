@@ -127,6 +127,15 @@ Une base PostgreSQL alimentée par l'API LinkedIn et l'annuaire des entreprises.
 
 ---
 
+### 💶 [Détection de faux billets : 4 modèles comparés, une application livrée](https://github.com/Heltondsm/python-detection-faux-billets)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6366f1?style=flat-square)
+
+1 500 billets mesurés par une machine, 6 dimensions. Avant de modéliser, la qualité des données : 37 marges manquantes estimées par régression plutôt que de supprimer des billets (dont 8 faux), 54 valeurs extrêmes analysées puis gardées car ce sont surtout des faux. 4 méthodes comparées sur 300 billets jamais vus (régression logistique, KNN, random forest, k-means). Résultat : la régression logistique détecte 98 faux sur 100 sans bloquer aucun vrai billet, et une application donne pour chaque billet sa probabilité d'être faux.
+
+---
+
 ### 🎵 [Catalogue musical : statistiques et calendrier de sortie](https://github.com/Heltondsm/analyse-streaming-musical)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
