@@ -55,6 +55,13 @@ Chaque projet ci-dessous a son dépôt, avec le code et un README détaillé. Po
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 
+**Machine learning**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Classification](https://img.shields.io/badge/Classification-R%C3%A9gression%20logistique%20%C2%B7%20KNN%20%C2%B7%20Random%20forest-6366f1?style=for-the-badge)
+![Clustering](https://img.shields.io/badge/Clustering-k--means%20%C2%B7%20ACP%20%C2%B7%20CAH-6366f1?style=for-the-badge)
+![Séries temporelles](https://img.shields.io/badge/S%C3%A9ries%20temporelles-Prophet%20%C2%B7%20SARIMA-6366f1?style=for-the-badge)
+
 **Bases de données et cloud**
 
 ![BigQuery](https://img.shields.io/badge/BigQuery%20(Google%20Cloud)-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white)
@@ -68,12 +75,16 @@ Chaque projet ci-dessous a son dépôt, avec le code et un README détaillé. Po
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![API REST](https://img.shields.io/badge/API%20REST-0f62fe?style=for-the-badge)
 
+**Qualité des données**
+
+![Dataiku](https://img.shields.io/badge/Dataiku-Core%20%26%20Advanced%20Designer-2AB1AC?style=for-the-badge&logo=dataiku&logoColor=white)
+![Data Quality](https://img.shields.io/badge/Data%20Quality-contr%C3%B4les%20%C2%B7%20r%C3%A9f%C3%A9rentiels%20%C2%B7%20rem%C3%A9diation-22c55e?style=for-the-badge)
+
 **IA agentique et automatisation**
 
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Agents IA (LLM)](https://img.shields.io/badge/Agents%20IA%20%28LLM%29-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![GitHub Actions (CI/CD)](https://img.shields.io/badge/GitHub%20Actions%20%28CI%2FCD%29-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=for-the-badge&logo=dataiku&logoColor=white)
 
 **Environnement**
 
@@ -86,6 +97,16 @@ Chaque projet ci-dessous a son dépôt, avec le code et un README détaillé. Po
 ---
 
 ## 🗂️ Projets
+
+### 🏦 ⭐ [Data Quality d'un référentiel tiers en crédit-bail : remédiation et détection des défaillances](https://github.com/Heltondsm/dataiku-data-quality-referentiel-tiers)
+![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=flat-square&logo=dataiku&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Data Quality](https://img.shields.io/badge/Data%20Quality-12%20r%C3%A8gles-22c55e?style=flat-square)
+
+Un loueur en crédit-bail suit 1 788 clients pour 118,7 M€ d'encours, avec un référentiel mal tenu (SIREN faux, doublons, noms mal saisis). Une chaîne Dataiku contrôle 12 règles de qualité, propose une correction pour chaque client mal identifié et croise le portefeuille avec le BODACC : 99 % de l'encours devient surveillable (contre 93,8 %), et 100 créances à déclarer avant la date limite ressortent chaque matin, pour 1,84 M€ d'exposition.
+
+---
 
 ### 💶 [Pilotage financier d'une PME : trésorerie, impayés, comparaison au secteur et assistant IA](https://github.com/Heltondsm/pilotage-financier-pme)
 ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
