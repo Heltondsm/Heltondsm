@@ -22,9 +22,9 @@
 
 ---
 
-**Data Analyst depuis 4 ans**, j'aide les équipes métier et la direction à piloter leur performance avec des **tableaux de bord, du reporting et des KPI** (SQL, Power BI, Python, Excel).
+**Data Analyst depuis 4 ans**, je construis des **tableaux de bord et du reporting** pour piloter la performance, je **fiabilise les données** à la source et j'**automatise avec l'IA** (SQL, Power BI, Python, Excel, Dataiku).
 
-Venu de la vente, autonome et rigoureux, j'explique les chiffres avec pédagogie et j'automatise avec des **agents IA**.
+Je viens de la vente : je pars des besoins métier et j'explique les chiffres simplement.
 
 Chaque projet ci-dessous a son dépôt, avec le code et un README détaillé. Pour une vue d'ensemble, mon portfolio : **[heltondsm.github.io](https://heltondsm.github.io/)**.
 
@@ -251,9 +251,8 @@ Un site e-commerce pivote sa stratégie. J'analyse l'impact : trafic ×30, taux 
 
 | Période | Rôle | Impact data |
 |:---:|---|---|
-| 01/2022 - 09/2026 | **Data Analyst e-commerce et marketing** · indépendant, 10 boutiques Shopify | Coût d'acquisition réduit de 9 % (suivi des campagnes Meta Ads dans Power BI), conversion de 1,6 à 1,9 % avec 8 tests A/B en Python, 11 % du chiffre d'affaires généré par des relances ciblées (segmentation RFM) |
-| 09/2022 - 07/2024 | **Data Analyst / Directeur adjoint** · HUBSIDE STORE | Reporting hebdomadaire de 4 boutiques automatisé (SQL, tableau de bord de 12 KPI), écarts CRM et encaissements ramenés sous 1 %, taux de transformation +2 points, panier moyen +6 % avec 8 vendeurs |
-| 06/2019 - 09/2022 | **Consultant technique principal, vente B2B** · BRICOMAN, GROUPE ADEO | Ventes B2B développées auprès des artisans du BTP, portefeuille de clients professionnels suivi à partir des données de ventes |
+| 01/2022 - 09/2026 | **Data Analyst BI** · Indépendant, e-commerce | Vision unique des ventes à partir de 5 sources et 15 KPI (SQL, Power BI), 3 h de reporting libérées par semaine (Python), coût d'acquisition réduit de 9 %, ventes +19 % à trafic égal, 1 h d'analyse gagnée par semaine avec un agent IA |
+| 09/2022 - 07/2024 | **Directeur adjoint et Data Analyst** · HUBSIDE, Retail | Écarts CRM / caisse ramenés sous 1 %, 2 h de suivi manuel par semaine remplacées par 12 KPI dans Power BI, ruptures des modèles les plus vendus de 8 à 3 par mois, taux de transformation +2 points, panier moyen +6 % avec 8 vendeurs |
 
 </div>
 
