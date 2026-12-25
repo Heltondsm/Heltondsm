@@ -98,13 +98,13 @@ Chaque projet ci-dessous a son dépôt, avec le code et un README détaillé. Po
 
 ## 🗂️ Projets
 
-### 🏦 ⭐ [Data Quality d'un référentiel tiers en crédit-bail : remédiation et détection des défaillances](https://github.com/Heltondsm/dataiku-data-quality-referentiel-tiers)
+### 🏦 ⭐ [Data Quality et risque de crédit : fiabiliser un référentiel clients sous Dataiku](https://github.com/Heltondsm/dataiku-data-quality-referentiel-tiers)
 ![Dataiku](https://img.shields.io/badge/Dataiku-2AB1AC?style=flat-square&logo=dataiku&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 ![Data Quality](https://img.shields.io/badge/Data%20Quality-12%20r%C3%A8gles-22c55e?style=flat-square)
 
-Un loueur en crédit-bail suit 1 788 clients pour 118,7 M€ d'encours, avec un référentiel mal tenu (SIREN faux, doublons, noms mal saisis). Une chaîne Dataiku contrôle 12 règles de qualité, propose une correction pour chaque client mal identifié et croise le portefeuille avec le BODACC : 99 % de l'encours devient surveillable (contre 93,8 %), et 100 créances à déclarer avant la date limite ressortent chaque matin, pour 1,84 M€ d'exposition.
+Un loueur en crédit-bail suit 1 788 clients pour 118,7 M€ d'encours, avec un référentiel mal tenu (SIREN faux, doublons, noms mal saisis). Une chaîne Dataiku contrôle 12 règles de qualité, propose une correction pour chaque client mal identifié et croise le portefeuille avec le BODACC : 99 % de l'encours devient surveillable (contre 93,8 %), et 100 créances à déclarer avant la date limite ressortent à chaque passage, pour 1,84 M€ d'exposition.
 
 ---
 
